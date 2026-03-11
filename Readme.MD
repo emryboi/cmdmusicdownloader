@@ -1,19 +1,3 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <title>Cmd Music Downloader</title>
-    <style>
-        body { font-family: Arial, sans-serif; background-color: #121212; color: #f0f0f0; line-height: 1.6; padding: 20px; }
-        h1, h2, h3 { color: #ff00ff; }
-        code { background-color: #222; padding: 2px 6px; border-radius: 4px; }
-        pre { background-color: #222; padding: 10px; border-radius: 6px; overflow-x: auto; }
-        a { color: #ff8c00; text-decoration: none; }
-        a:hover { text-decoration: underline; }
-    </style>
-</head>
-<body>
-
 <h1>Cmd Music Downloader</h1>
 
 <p>Cmd Music Downloader is a terminal-based YouTube audio downloader written in Python. It allows users to search for songs on YouTube, select from multiple results, and download them as MP3 files with a simple and interactive interface.</p>
